@@ -11,5 +11,4 @@ app.add_url_rule("/", view_func=index)
 
 
 def main(settings):
-    # Запусти здесь app.run, host и port возьми из settings.
     pass
