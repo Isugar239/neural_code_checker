@@ -1,9 +1,4 @@
 # Архитектура проекта
-
-
-```text
-gui/app.py ─┐
-            <─> core/analysis.py -> core/report.py
-web/app.py ─┘
-```
+`core/analysis.py` читает два файла, отправляет их в Gemini и печатает оценку
+и совпавшие диапазоны строк.
 
